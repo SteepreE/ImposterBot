@@ -1,0 +1,1 @@
+"""Imposter Bot application package."""
